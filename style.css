@@ -1,0 +1,429 @@
+/* Hotaru Mail — 公開ページ */
+:root {
+    --night: #0b1120;
+    --deep: #0e1424;
+    --panel: #141b2e;
+    --ink: #eef1fa;
+    --ink-2: #a9b2cc;
+    --ink-3: #7480a0;
+    --line: rgba(255, 255, 255, 0.08);
+    --glow: #d4f46a;
+    --glow-ink: #1a2208;
+    --serif: 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif;
+    --sans: 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', system-ui, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+html {
+    background: var(--night);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-feature-settings: 'palt' 1;
+    -webkit-font-smoothing: antialiased;
+    text-size-adjust: 100%;
+}
+body {
+    margin: 0;
+    line-height: 1.85;
+    font-size: 16px;
+}
+a {
+    color: inherit;
+}
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--glow);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.wrap {
+    width: min(1120px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+/* ---------- 上の帯 ---------- */
+.top {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-family: var(--serif);
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+.dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--glow);
+    box-shadow: 0 0 14px 3px rgba(212, 244, 106, 0.45);
+}
+.top nav {
+    display: flex;
+    gap: 22px;
+    font-size: 14px;
+    color: var(--ink-2);
+}
+.top nav a {
+    text-decoration: none;
+}
+.top nav a:hover,
+.top nav a[aria-current='page'] {
+    color: var(--ink);
+}
+
+/* ---------- 最初の画面 ---------- */
+.hero {
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 40px;
+}
+.hero canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+.hero .wrap {
+    position: relative;
+}
+.hero h1 {
+    margin: 96px 0 0;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(29px, 7.4vw, 84px);
+    line-height: 1.28;
+    letter-spacing: 0.02em;
+}
+.hero .lead {
+    max-width: 34em;
+    margin: 28px 0 0;
+    color: var(--ink-2);
+    font-size: 17px;
+    line-height: 2;
+}
+.get {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 18px;
+    margin-top: 40px;
+}
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    height: 52px;
+    padding: 0 26px;
+    border-radius: 16px;
+    background: var(--glow);
+    color: var(--glow-ink);
+    font-weight: 700;
+    font-size: 15.5px;
+    text-decoration: none;
+    box-shadow: 0 0 32px rgba(212, 244, 106, 0.28);
+}
+.badge.soon {
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: none;
+    font-weight: 500;
+}
+.req {
+    color: var(--ink-3);
+    font-size: 13px;
+}
+
+.shot {
+    margin: 72px auto 0;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px var(--line), 0 40px 120px rgba(0, 0, 0, 0.55), 0 0 160px rgba(212, 244, 106, 0.05);
+    position: relative;
+    background: var(--deep);
+}
+/* Mac のウインドウの信号ボタン（画面写真の幅に合わせて伸び縮みする） */
+.lights {
+    position: absolute;
+    left: 1.406%;
+    top: 2.375%;
+    width: 4.06%;
+    display: flex;
+    gap: 15.38%;
+}
+.lights i {
+    width: 23.08%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #ff5f57;
+}
+.lights i:nth-child(2) {
+    background: #febc2e;
+}
+.lights i:nth-child(3) {
+    background: #28c840;
+}
+
+/* ---------- 機能 ---------- */
+.section {
+    padding: 120px 0 0;
+}
+.feature {
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 56px;
+    align-items: center;
+    padding: 56px 0;
+    border-top: 1px solid var(--line);
+}
+.feature:nth-child(even) {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+}
+.feature:nth-child(even) .text {
+    order: 2;
+}
+.feature h2 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(26px, 3.2vw, 36px);
+    line-height: 1.45;
+    letter-spacing: 0.02em;
+}
+.feature p {
+    margin: 18px 0 0;
+    color: var(--ink-2);
+}
+.feature ul {
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+    color: var(--ink-2);
+    font-size: 15px;
+}
+.feature li {
+    position: relative;
+    padding-left: 20px;
+    margin-top: 6px;
+}
+.feature li::before {
+    content: '';
+    position: absolute;
+    left: 2px;
+    top: 0.8em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--ink-3);
+}
+.feature .pic {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 0 1px var(--line), 0 24px 70px rgba(0, 0, 0, 0.45);
+}
+
+/* ---------- 有料プランなし ---------- */
+.free {
+    margin-top: 120px;
+    padding: 72px 0;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+}
+.free h2 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(30px, 4.4vw, 52px);
+    line-height: 1.35;
+}
+.free p {
+    max-width: 40em;
+    color: var(--ink-2);
+    margin: 20px 0 0;
+}
+.free .list {
+    margin-top: 32px;
+    columns: 3 220px;
+    column-gap: 40px;
+    color: var(--ink);
+    font-size: 15px;
+}
+.free .list span {
+    display: block;
+    padding: 6px 0;
+    break-inside: avoid;
+    border-bottom: 1px solid var(--line);
+}
+
+.privacy-note {
+    padding: 88px 0 24px;
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 56px;
+}
+.privacy-note h2 {
+    margin: 0;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(24px, 3vw, 32px);
+    line-height: 1.5;
+}
+.privacy-note p {
+    margin: 0 0 14px;
+    color: var(--ink-2);
+}
+
+/* ---------- 文書のページ（サポート・プライバシー） ---------- */
+.doc {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 0 40px;
+}
+.doc h1 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: clamp(32px, 5vw, 46px);
+    line-height: 1.35;
+    margin: 0 0 12px;
+}
+.doc .meta {
+    color: var(--ink-3);
+    font-size: 13px;
+}
+.doc h2 {
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 24px;
+    margin: 56px 0 8px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+}
+.doc h3 {
+    font-size: 16.5px;
+    margin: 30px 0 4px;
+}
+.doc p,
+.doc li {
+    color: var(--ink-2);
+}
+.doc ul,
+.doc ol {
+    padding-left: 1.3em;
+}
+.doc li {
+    margin: 4px 0;
+}
+.doc strong {
+    color: var(--ink);
+    font-weight: 600;
+}
+.doc code,
+.doc kbd {
+    font-family: ui-monospace, 'SF Mono', monospace;
+    font-size: 0.88em;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 1px 6px;
+    color: var(--ink);
+}
+.doc table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+    margin-top: 12px;
+}
+.doc td {
+    padding: 8px 4px;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink-2);
+    vertical-align: top;
+}
+.doc td:first-child {
+    width: 34%;
+    color: var(--ink);
+}
+.doc .en {
+    margin-top: 72px;
+}
+
+/* ---------- 下 ---------- */
+footer {
+    margin-top: 96px;
+    padding: 36px 0 48px;
+    border-top: 1px solid var(--line);
+    color: var(--ink-3);
+    font-size: 13px;
+}
+footer .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 16px;
+}
+footer nav {
+    display: flex;
+    gap: 20px;
+}
+footer a {
+    text-decoration: none;
+}
+footer a:hover {
+    color: var(--ink);
+}
+
+@media (max-width: 820px) {
+    .feature,
+    .feature:nth-child(even),
+    .privacy-note {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+    .feature:nth-child(even) .text {
+        order: 0;
+    }
+    .hero h1 {
+        margin-top: 56px;
+    }
+    .top nav {
+        gap: 14px;
+        font-size: 13px;
+    }
+    .brand {
+        font-size: 18px;
+    }
+    .section {
+        padding-top: 72px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero canvas {
+        display: none;
+    }
+}
+
+p,
+li {
+    text-wrap: pretty;
+}

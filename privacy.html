@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>プライバシーポリシー — Hotaru Mail</title>
+<meta name="description" content="Hotaru Mail のプライバシーポリシー。開発者は利用者の情報を集めません。">
+<meta name="theme-color" content="#0b1120">
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+    <div class="top">
+        <a class="brand" href="./"><span class="dot"></span>Hotaru Mail</a>
+        <nav aria-label="ページ"><a href="support.html">サポート</a><a href="privacy.html" aria-current="page">プライバシー</a></nav>
+    </div>
+</div>
+
+<main class="wrap">
+    <article class="doc">
+        <h1>プライバシーポリシー</h1>
+        <p class="meta">制定日：2026 年 11 月 30 日</p>
+
+        <p>Hotaru Mail（以下「本アプリ」）は、Mac で使うメールアプリです。本アプリの開発者（以下「開発者」）は、利用者の個人情報を集めません。このページでは、本アプリがどの情報をどこに保存し、どこと通信するかを説明します。</p>
+
+        <h2>開発者が集める情報</h2>
+        <p><strong>ありません。</strong>本アプリには開発者のサーバーがなく、アカウント登録もありません。利用状況の解析、広告、トラッキングのための仕組みは入っていません。開発者が利用者のメール・アドレス帳・パスワード・使い方を見ることはできません。</p>
+
+        <h2>この Mac に保存する情報</h2>
+        <p>次の情報は、本アプリの保存場所（macOS のサンドボックスの中）にだけ保存します。</p>
+        <ul>
+            <li>利用者が追加したメールアカウントの設定（メールアドレス、サーバー名など）</li>
+            <li>メールサーバーから受け取ったメールと添付ファイル、下書き、送信予約</li>
+            <li>スヌーズ・リマインダー・ピン留め・チームのコメントなど、本アプリの中で付けた印</li>
+            <li>メールのパスワードと AI の API キー（macOS のキーチェーンに保管した鍵で暗号化して保存）</li>
+        </ul>
+        <p>本アプリを削除すると、これらの情報も Mac から消えます。アカウントを外した時は、そのアカウントのメールを本アプリから消します（メールサーバーのメールは消しません）。</p>
+
+        <h2>本アプリが通信する相手</h2>
+        <table>
+            <tr><td>利用者のメールサーバー</td><td>メールの受信（IMAP）と送信（SMTP）のため、利用者が設定したサーバー（iCloud メール、Gmail など）と直接通信します。扱いは各メールサービスのプライバシーポリシーに従います。</td></tr>
+            <tr><td>Anthropic（AI を使う時だけ）</td><td>利用者が自分の Claude の API キーを入れ、送ることに同意した場合に限り、AI の機能（要約・返信の候補・作成・書き直し・翻訳・「AI に聞く」）を使った時に、そのメールの件名・本文・送信者名などを Anthropic の API に送ります。送り先は利用者のアカウントで、開発者には届きません。扱いは <a href="https://www.anthropic.com/legal/privacy">Anthropic のプライバシーポリシー</a>に従います。API キーを消せば、いつでも止められます。キーが無い時の「簡易モード」は Mac の中だけで動きます。</td></tr>
+            <tr><td>メールの中の画像の送り主</td><td>「外部の画像を読み込む」をオンにしている時は、メールに含まれる画像を送り主のサーバーから読み込みます。開封を知らせるための 1×1 の画像は、オンでも読み込みません。オフにすると外部の画像はすべて止めます。</td></tr>
+            <tr><td>同じネットワークの人（設定でオンにした時だけ）</td><td>「同じネットワークの人に共有リンクを開いてもらう」をオンにすると、利用者が共有したメールとそのコメント・共同編集の下書きだけを、共有リンクを知っている同じネットワークの人が開けるようになります。初めはオフです。</td></tr>
+        </table>
+        <p>メールの中のリンクは、利用者が押した時に Mac の既定のブラウザで開きます。</p>
+
+        <h2>通知</h2>
+        <p>新着メールやリマインダーを、macOS の通知で知らせます。通知は macOS の設定でいつでも止められます。</p>
+
+        <h2>子どもの利用</h2>
+        <p>本アプリは子ども向けではありません。13 歳未満の子どもの情報を意図して扱うことはありません。</p>
+
+        <h2>このポリシーの変更</h2>
+        <p>内容を変える時は、このページを更新し、制定日の下に改定日を書きます。</p>
+
+        <h2>お問い合わせ</h2>
+        <p>このポリシーについてのお問い合わせは、<a href="https://github.com/Shosuke24/hotaru-mail/issues">GitHub の Issues</a> へお寄せください。</p>
+
+        <section class="en" lang="en">
+            <h2>Privacy Policy (English summary)</h2>
+            <p><strong>The developer collects no data.</strong> Hotaru Mail has no developer-run server, no account sign-up, no analytics, no advertising and no tracking.</p>
+            <ul>
+                <li>Mail, attachments, drafts and settings are stored only on your Mac, inside the app's sandbox. Passwords and API keys are encrypted with a key kept in the macOS Keychain.</li>
+                <li>The app talks directly to the mail servers you configure (IMAP/SMTP).</li>
+                <li>Only if you enter your own Anthropic Claude API key and agree, the subject and body of an email are sent to Anthropic when you use an AI feature. The developer never receives it. Without a key, a simple on-device mode is used.</li>
+                <li>Remote images in emails are loaded from the sender's server only when “Load remote images” is on; 1×1 tracking pixels are always blocked.</li>
+                <li>Only if you turn on local-network sharing (off by default), people on the same network can open conversations you explicitly shared, by link.</li>
+            </ul>
+            <p>Contact: <a href="https://github.com/Shosuke24/hotaru-mail/issues">GitHub Issues</a>. Effective date: November 30, 2026.</p>
+        </section>
+    </article>
+</main>
+
+<footer>
+    <div class="wrap">
+        <span>© 2026 Hotaru Mail</span>
+        <nav aria-label="フッター"><a href="./">トップ</a><a href="support.html">サポート</a><a href="https://github.com/Shosuke24/hotaru-mail/issues">お問い合わせ</a></nav>
+    </div>
+</footer>
+</body>
+</html>

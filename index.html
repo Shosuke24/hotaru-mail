@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotaru Mail — 大事なメールだけが、光る。</title>
+<meta name="description" content="Hotaru Mail は Mac のメールアプリ。スマート受信トレイ、Gatekeeper、スヌーズ、送信予約、返事がない時のリマインダー、AI の要約、チームのコメントまで、有料プランなしで全部使えます。">
+<meta property="og:title" content="Hotaru Mail — 大事なメールだけが、光る。">
+<meta property="og:description" content="スマート受信トレイ・Gatekeeper・スヌーズ・送信予約・AI・チームのコメント。有料プランはありません。">
+<meta property="og:image" content="https://shosuke24.github.io/hotaru-mail/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b1120">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+    <canvas id="fireflies" aria-hidden="true"></canvas>
+    <div class="wrap">
+        <div class="top">
+            <a class="brand" href="./"><span class="dot"></span>Hotaru Mail</a>
+            <nav aria-label="ページ"><a href="support.html">サポート</a><a href="privacy.html">プライバシー</a></nav>
+        </div>
+        <h1>大事なメールだけが、<br>光る。</h1>
+        <p class="lead">人からのメールを先に、通知やニュースレターはまとめて。初めての送信者は入口で止め、いま読めないメールはあとで戻す。Mac のための、静かな受信トレイです。</p>
+        <div class="get">
+            <span class="badge soon">Mac App Store で近日公開</span>
+            <span class="req">無料・macOS 12 以降・画面は日本語</span>
+        </div>
+        <div class="shot">
+            <img src="img/1-inbox-ai.jpg" width="1600" height="1000" alt="Hotaru Mail の受信トレイ。左にフォルダ、中央に「優先」「新着」に分かれたメールの一覧、右に開いたメールと AI の要約">
+            <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="wrap section">
+        <section class="feature">
+            <div class="text">
+                <h2>受信トレイが、<br>人を先に見せる。</h2>
+                <p>スマート受信トレイは、人からのメール・通知・ニュースレターを自動で分けます。未読の光は、本当に読むべきものにだけ。</p>
+                <ul>
+                    <li>ピン留め・あとで読む・同じ送信者をまとめる</li>
+                    <li>長いやりとりは AI が要点・やること・期限にまとめる</li>
+                    <li>開封を知らせる追跡用の画像は止める</li>
+                </ul>
+            </div>
+            <div class="pic"><img src="img/6-light.jpg" width="1600" height="1000" loading="lazy" alt="昼の表示の受信トレイ"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        </section>
+
+        <section class="feature">
+            <div class="text">
+                <h2>知らない送信者は、<br>入口で止める。</h2>
+                <p>Gatekeeper は、初めての送信者からのメールを受信トレイの手前で預かります。受け取るかブロックするかを、最初の一通で決めるだけ。</p>
+            </div>
+            <div class="pic"><img src="img/4-gatekeeper.jpg" width="1600" height="1000" loading="lazy" alt="Gatekeeper の画面。初めての送信者ごとに「受け取る」「ブロック」のボタン"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        </section>
+
+        <section class="feature">
+            <div class="text">
+                <h2>読む時間も、送る時間も、<br>自分で決める。</h2>
+                <ul>
+                    <li>スヌーズ：決めた時間に受信トレイへ戻す</li>
+                    <li>送信予約と、送ってすぐの取り消し</li>
+                    <li>リマインダー：返事が来なかったら知らせる</li>
+                    <li>ウインドウを閉じても、時間どおりに動き続ける</li>
+                </ul>
+            </div>
+            <div class="pic"><img src="img/3-snooze.jpg" width="1600" height="1000" loading="lazy" alt="スヌーズの時間を選ぶメニュー"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        </section>
+
+        <section class="feature">
+            <div class="text">
+                <h2>受信トレイに、<br>聞けばいい。</h2>
+                <p>「今週中に返事が必要なメールは？」と聞くと、もとのメールを添えて答えます。要約、返信の候補、指示からの下書き、書き直し、翻訳も。</p>
+                <ul>
+                    <li>AI は Anthropic の Claude。あなたの API キーで動きます</li>
+                    <li>キーが無くても、この Mac の中だけで動く簡易モードあり</li>
+                </ul>
+            </div>
+            <div class="pic"><img src="img/5-ask-ai.jpg" width="1600" height="1000" loading="lazy" alt="「AI に聞く」で、返事が必要なメールを答えている画面"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        </section>
+
+        <section class="feature">
+            <div class="text">
+                <h2>チームで、<br>同じメールを見ながら話す。</h2>
+                <p>メールを共有して、コメントと @ での呼びかけ。担当と期限を割り当て、下書きは一緒に直せます。共有リンクは、同じネットワークの人が開けます。</p>
+            </div>
+            <div class="pic"><img src="img/2-team.jpg" width="1600" height="1000" loading="lazy" alt="メールの右にチームのコメントと担当者が並ぶ画面"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        </section>
+    </div>
+
+    <section class="free">
+        <div class="wrap">
+            <h2>有料プランは、ありません。</h2>
+            <p>ほかのメールアプリでは有料になりがちな機能も、すべて最初から使えます。アカウント登録も要りません。</p>
+            <div class="list">
+                <span>スマート受信トレイ</span><span>Gatekeeper</span><span>スヌーズ</span><span>送信予約・送信の取り消し</span><span>返事がない時のリマインダー</span><span>AI の要約・返信の候補</span><span>AI での作成・書き直し・翻訳</span><span>メールについて AI に聞く</span><span>チームのコメント・@</span><span>担当と期限の割り当て</span><span>下書きの共同編集</span><span>共有リンク</span><span>複数アカウントの統合</span><span>テンプレート・署名</span><span>会議の招待への出欠</span><span>添付ファイルの一覧</span><span>コマンドパレット</span><span>5 つの光の色</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="wrap privacy-note">
+        <h2>メールは、<br>あなたの Mac の中に。</h2>
+        <div>
+            <p>Hotaru Mail には、開発者のサーバーがありません。メールはあなたのメールサーバーから直接受け取り、この Mac の中に保存します。パスワードは macOS のキーチェーンの鍵で暗号化します。</p>
+            <p>解析や広告のための情報は、何も集めません。AI を使う時だけ、あなたの API キーで Anthropic にそのメールを送ります（使う前に確認します）。</p>
+            <p><a href="privacy.html">プライバシーポリシーを読む</a></p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="wrap">
+        <span>© 2026 Hotaru Mail</span>
+        <nav aria-label="フッター"><a href="support.html">サポート</a><a href="privacy.html">プライバシー</a><a href="https://github.com/Shosuke24/hotaru-mail/issues">お問い合わせ</a></nav>
+    </div>
+</footer>
+
+<script>
+// 蛍：ゆっくり明滅しながら漂う（動きを減らす設定の時は出さない）
+(() => {
+    const c = document.getElementById('fireflies');
+    if (!c || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const ctx = c.getContext('2d');
+    let w = 0, h = 0, dpr = 1;
+    const flies = Array.from({ length: 34 }, () => ({ x: Math.random(), y: Math.random() * 0.7, r: 1 + Math.random() * 1.8, p: Math.random() * Math.PI * 2, s: 0.4 + Math.random() * 0.8, dx: (Math.random() - 0.5) * 0.00012, dy: (Math.random() - 0.5) * 0.0001 }));
+    const size = () => { dpr = devicePixelRatio || 1; w = c.clientWidth; h = c.clientHeight; c.width = w * dpr; c.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0); };
+    size();
+    addEventListener('resize', size);
+    const draw = (t) => {
+        ctx.clearRect(0, 0, w, h);
+        for (const f of flies) {
+            f.x = (f.x + f.dx + 1) % 1;
+            f.y = Math.min(0.75, Math.max(0.02, f.y + f.dy + Math.sin(t / 2400 + f.p) * 0.00008));
+            const a = 0.25 + 0.75 * Math.max(0, Math.sin(t / 1000 * f.s + f.p));
+            const x = f.x * w, y = f.y * h;
+            const g = ctx.createRadialGradient(x, y, 0, x, y, f.r * 9);
+            g.addColorStop(0, `rgba(222,250,130,${0.55 * a})`);
+            g.addColorStop(1, 'rgba(212,244,106,0)');
+            ctx.fillStyle = g;
+            ctx.beginPath(); ctx.arc(x, y, f.r * 9, 0, Math.PI * 2); ctx.fill();
+            ctx.fillStyle = `rgba(240,255,190,${a})`;
+            ctx.beginPath(); ctx.arc(x, y, f.r, 0, Math.PI * 2); ctx.fill();
+        }
+        requestAnimationFrame(draw);
+    };
+    requestAnimationFrame(draw);
+})();
+</script>
+</body>
+</html>
