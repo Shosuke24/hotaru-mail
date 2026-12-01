@@ -20,7 +20,7 @@
 <main class="wrap">
     <article class="doc">
         <h1>プライバシーポリシー</h1>
-        <p class="meta">制定日：2026 年 11 月 30 日</p>
+        <p class="meta">制定日：2026 年 11 月 30 日　改定日：2026 年 12 月 1 日</p>
 
         <p>Hotaru Mail（以下「本アプリ」）は、Mac で使うメールアプリです。本アプリの開発者（以下「開発者」）は、利用者の個人情報を集めません。このページでは、本アプリがどの情報をどこに保存し、どこと通信するかを説明します。</p>
 
@@ -33,6 +33,8 @@
             <li>利用者が追加したメールアカウントの設定（メールアドレス、サーバー名など）</li>
             <li>メールサーバーから受け取ったメールと添付ファイル、下書き、送信予約</li>
             <li>スヌーズ・リマインダー・ピン留め・チームのコメントなど、本アプリの中で付けた印</li>
+            <li>カレンダーの予定と会議メモ、おまかせ整理のルール、スマートフォルダ、「AI に聞く」の質問と答えの履歴</li>
+            <li>開封の確認の記録（送ったメールを誰がいつ開いたか、相手のメールアプリが返した確認の内容）</li>
             <li>メールのパスワードと AI の API キー（macOS のキーチェーンに保管した鍵で暗号化して保存）</li>
         </ul>
         <p>本アプリを削除すると、これらの情報も Mac から消えます。アカウントを外した時は、そのアカウントのメールを本アプリから消します（メールサーバーのメールは消しません）。</p>
@@ -40,11 +42,13 @@
         <h2>本アプリが通信する相手</h2>
         <table>
             <tr><td>利用者のメールサーバー</td><td>メールの受信（IMAP）と送信（SMTP）のため、利用者が設定したサーバー（iCloud メール、Gmail など）と直接通信します。扱いは各メールサービスのプライバシーポリシーに従います。</td></tr>
-            <tr><td>Anthropic（AI を使う時だけ）</td><td>利用者が自分の Claude の API キーを入れ、送ることに同意した場合に限り、AI の機能（要約・返信の候補・作成・書き直し・翻訳・「AI に聞く」）を使った時に、そのメールの件名・本文・送信者名などを Anthropic の API に送ります。送り先は利用者のアカウントで、開発者には届きません。扱いは <a href="https://www.anthropic.com/legal/privacy">Anthropic のプライバシーポリシー</a>に従います。API キーを消せば、いつでも止められます。キーが無い時の「簡易モード」は Mac の中だけで動きます。</td></tr>
+            <tr><td>Anthropic（AI を使う時だけ）</td><td>利用者が自分の Claude の API キーを入れ、送ることに同意した場合に限り、AI の機能（要約・返信の候補・作成・書き直し・翻訳・「AI に聞く」）を使った時に、そのメールの件名・本文・送信者名などを Anthropic の API に送ります。おまかせ整理で「AI の判断」の条件を書いたルールや、「AI が返信を先に下書きする」（どちらも初めはオフ）を使う時は、新しく届いたメールのうち対象になるものを、届いた時に送ります。送り先は利用者のアカウントで、開発者には届きません。扱いは <a href="https://www.anthropic.com/legal/privacy">Anthropic のプライバシーポリシー</a>に従います。API キーを消せば、いつでも止められます。キーが無い時の「簡易モード」は Mac の中だけで動きます。</td></tr>
             <tr><td>メールの中の画像の送り主</td><td>「外部の画像を読み込む」をオンにしている時は、メールに含まれる画像を送り主のサーバーから読み込みます。開封を知らせるための 1×1 の画像は、オンでも読み込みません。オフにすると外部の画像はすべて止めます。</td></tr>
             <tr><td>同じネットワークの人（設定でオンにした時だけ）</td><td>「同じネットワークの人に共有リンクを開いてもらう」をオンにすると、利用者が共有したメールとそのコメント・共同編集の下書きだけを、共有リンクを知っている同じネットワークの人が開けるようになります。初めはオフです。</td></tr>
+            <tr><td>メールの相手（開封の確認）</td><td>利用者が「開封の確認を頼む」をオンにして送ったメールには、相手のメールアプリに確認を頼む印（Disposition-Notification-To）を付けます。相手から確認を求められたメールでは、利用者が「確認を送る」を選んだ時（または設定で「いつも送る」にした時）だけ、開いた日時を相手に返します。追跡用の画像やサーバーは使いません。</td></tr>
+            <tr><td>予定の参加者（招待）</td><td>予定に参加者を入れて招待を送ると、予定の名前・日時・場所・会議のリンク・説明・参加者の名前とアドレスを、利用者のメールアカウントから参加者に送ります。</td></tr>
         </table>
-        <p>メールの中のリンクは、利用者が押した時に Mac の既定のブラウザで開きます。</p>
+        <p>メールの中のリンクや会議のリンクは、利用者が押した時に Mac の既定のブラウザで開きます。「タスクのアプリに送る」を選んだ時は、メールの件名・差出人・抜粋を、その Mac のアプリ（Things・Todoist・OmniFocus）に渡します。</p>
 
         <h2>通知</h2>
         <p>新着メールやリマインダーを、macOS の通知で知らせます。通知は macOS の設定でいつでも止められます。</p>
@@ -67,8 +71,10 @@
                 <li>Only if you enter your own Anthropic Claude API key and agree, the subject and body of an email are sent to Anthropic when you use an AI feature. The developer never receives it. Without a key, a simple on-device mode is used.</li>
                 <li>Remote images in emails are loaded from the sender's server only when “Load remote images” is on; 1×1 tracking pixels are always blocked.</li>
                 <li>Only if you turn on local-network sharing (off by default), people on the same network can open conversations you explicitly shared, by link.</li>
+                <li>Read receipts use the standard email mechanism: the app asks the recipient's mail app for a receipt only when you turn it on, and sends a receipt back only when you agree. Calendar invitations are sent from your own mail account to the attendees you add.</li>
+                <li>AI conditions in rules and AI reply drafts (both off by default) send the relevant new emails to Anthropic with your own API key.</li>
             </ul>
-            <p>Contact: <a href="https://github.com/Shosuke24/hotaru-mail/issues">GitHub Issues</a>. Effective date: November 30, 2026.</p>
+            <p>Contact: <a href="https://github.com/Shosuke24/hotaru-mail/issues">GitHub Issues</a>. Effective date: November 30, 2026. Updated: December 1, 2026.</p>
         </section>
     </article>
 </main>

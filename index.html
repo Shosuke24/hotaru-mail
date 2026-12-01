@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hotaru Mail — 大事なメールだけが、光る。</title>
-<meta name="description" content="Hotaru Mail は Mac のメールアプリ。スマート受信トレイ、Gatekeeper、スヌーズ、送信予約、返事がない時のリマインダー、AI の要約、チームのコメントまで、有料プランなしで全部使えます。">
+<meta name="description" content="Hotaru Mail は Mac のメールアプリ。スマート受信トレイ、Gatekeeper、スヌーズ、送信予約、カレンダーと会議メモ、開封の確認、おまかせ整理、AI の要約と下書き、チームのコメントまで、有料プランなしで全部使えます。">
 <meta property="og:title" content="Hotaru Mail — 大事なメールだけが、光る。">
-<meta property="og:description" content="スマート受信トレイ・Gatekeeper・スヌーズ・送信予約・AI・チームのコメント。有料プランはありません。">
+<meta property="og:description" content="スマート受信トレイ・Gatekeeper・カレンダーと会議メモ・開封の確認・おまかせ整理・AI・チームのコメント。有料プランはありません。">
 <meta property="og:image" content="https://shosuke24.github.io/hotaru-mail/img/og.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -53,8 +53,34 @@
 
         <section class="feature">
             <div class="text">
+                <h2>今日やることが、<br>1 枚でわかる。</h2>
+                <p>ホームには、今日の予定、返事を待っている人、自分の担当、今日戻ってくるメール、開封されたメールが並びます。朝いちばんに開く画面です。</p>
+            </div>
+            <div class="pic"><img src="img/7-home.jpg" width="1600" height="1000" loading="lazy" alt="ホームの画面。左に返事を待っている人、右に今日の予定の流れと自分の担当"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        </section>
+
+        <section class="feature">
+            <div class="text">
+                <h2>会議のあとは、<br>メモを渡すだけ。</h2>
+                <p>メールで届いた招待は、自動でカレンダーに入ります。予定を作って参加者を入れれば、招待のメールを送り、「参加」「欠席」の返事も反映します。</p>
+                <ul>
+                    <li>Google Meet・Zoom・Teams のリンクから、そのまま参加</li>
+                    <li>会議メモを AI が「決まったこと・やること」にまとめる</li>
+                    <li>まとめたメモを、参加者にそのまま送る</li>
+                </ul>
+            </div>
+            <div class="pic"><img src="img/8-calendar.jpg" width="1600" height="1000" loading="lazy" alt="週のカレンダーと、予定の右に会議メモと AI のまとめ"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div></div>
+        </section>
+
+        <section class="feature">
+            <div class="text">
                 <h2>知らない送信者は、<br>入口で止める。</h2>
                 <p>Gatekeeper は、初めての送信者からのメールを受信トレイの手前で預かります。受け取るかブロックするかを、最初の一通で決めるだけ。</p>
+                <ul>
+                    <li>おまかせ整理：「ニュースレターは既読にしてあとで読むへ」のようなルールで、新着を自動で片づける</li>
+                    <li>「請求書や支払いの案内」のような、ふつうの言葉の条件も AI が判断</li>
+                    <li>スマートフォルダ：よく使う検索をサイドバーに</li>
+                </ul>
             </div>
             <div class="pic"><img src="img/4-gatekeeper.jpg" width="1600" height="1000" loading="lazy" alt="Gatekeeper の画面。初めての送信者ごとに「受け取る」「ブロック」のボタン"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div></div>
         </section>
@@ -66,6 +92,7 @@
                     <li>スヌーズ：決めた時間に受信トレイへ戻す</li>
                     <li>送信予約と、送ってすぐの取り消し</li>
                     <li>リマインダー：返事が来なかったら知らせる</li>
+                    <li>開封の確認：相手のメールアプリが返すと「開きました」と出る</li>
                     <li>ウインドウを閉じても、時間どおりに動き続ける</li>
                 </ul>
             </div>
@@ -75,7 +102,7 @@
         <section class="feature">
             <div class="text">
                 <h2>受信トレイに、<br>聞けばいい。</h2>
-                <p>「今週中に返事が必要なメールは？」と聞くと、もとのメールを添えて答えます。要約、返信の候補、指示からの下書き、書き直し、翻訳も。</p>
+                <p>「今週中に返事が必要なメールは？」と聞くと、もとのメールを添えて答えます。要約、返信の候補、指示からの下書き、書き直し、翻訳も。返事が要りそうなメールには、返信の下書きを先に用意しておけます（送るのは、あなたが直してから）。</p>
                 <ul>
                     <li>AI は Anthropic の Claude。あなたの API キーで動きます</li>
                     <li>キーが無くても、この Mac の中だけで動く簡易モードあり</li>
@@ -87,7 +114,7 @@
         <section class="feature">
             <div class="text">
                 <h2>チームで、<br>同じメールを見ながら話す。</h2>
-                <p>メールを共有して、コメントと @ での呼びかけ。担当と期限を割り当て、下書きは一緒に直せます。共有リンクは、同じネットワークの人が開けます。</p>
+                <p>メールを共有して、コメントと @ での呼びかけ。担当と期限を割り当て、下書きは一緒に直せます。共有リンクは、同じネットワークの人が開けます。リンクの期限とコメントの可否も決められます。</p>
             </div>
             <div class="pic"><img src="img/2-team.jpg" width="1600" height="1000" loading="lazy" alt="メールの右にチームのコメントと担当者が並ぶ画面"><div class="lights" aria-hidden="true"><i></i><i></i><i></i></div></div>
         </section>
@@ -98,7 +125,7 @@
             <h2>有料プランは、ありません。</h2>
             <p>ほかのメールアプリでは有料になりがちな機能も、すべて最初から使えます。アカウント登録も要りません。</p>
             <div class="list">
-                <span>スマート受信トレイ</span><span>Gatekeeper</span><span>スヌーズ</span><span>送信予約・送信の取り消し</span><span>返事がない時のリマインダー</span><span>AI の要約・返信の候補</span><span>AI での作成・書き直し・翻訳</span><span>メールについて AI に聞く</span><span>チームのコメント・@</span><span>担当と期限の割り当て</span><span>下書きの共同編集</span><span>共有リンク</span><span>複数アカウントの統合</span><span>テンプレート・署名</span><span>会議の招待への出欠</span><span>添付ファイルの一覧</span><span>コマンドパレット</span><span>5 つの光の色</span>
+                <span>ホーム</span><span>スマート受信トレイ</span><span>Gatekeeper</span><span>おまかせ整理（ルール）</span><span>スマートフォルダ</span><span>ふつうの言葉で検索</span><span>スヌーズ</span><span>送信予約・送信の取り消し</span><span>返事がない時のリマインダー</span><span>開封の確認</span><span>カレンダーと招待</span><span>会議メモの AI まとめ</span><span>AI の要約・返信の候補</span><span>AI での作成・書き直し・翻訳</span><span>AI が返信を先に下書き</span><span>メールについて AI に聞く（履歴つき）</span><span>チームのコメント・@</span><span>担当と期限の割り当て</span><span>下書きの共同編集</span><span>期限つきの共有リンク</span><span>タスクのアプリに送る</span><span>複数アカウントの統合</span><span>テンプレート・署名</span><span>会議の招待への出欠</span><span>添付ファイルの一覧</span><span>コマンドパレット</span><span>5 つの光の色</span>
             </div>
         </div>
     </section>
