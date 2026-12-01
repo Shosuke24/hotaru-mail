@@ -1,0 +1,65 @@
+# Hotaru Mail
+
+> Hotaru Mail（ホタル メール）は、Mac のメールアプリです。人からのメールを先に見せて通知やニュースレターはまとめる「スマート受信トレイ」、初めての送信者を入口で止める「Gatekeeper」、スヌーズ、送信予約、カレンダーと会議メモ、開封の確認、おまかせ整理（ルール）、AI の要約と下書き、チームのコメントまで、有料プランなしで全部使えます。開発者のサーバーはなく、メールは利用者の Mac の中に保存されます。
+
+- 提供: kitto（きっと）のワーク事業 — https://kitto.company/
+- 対応: Mac（macOS 12 以降）。画面は日本語
+- 料金: 無料。有料プランはなく、アカウント登録も要らない
+- 入手: Mac App Store で近日公開
+- 公式サイト: https://hotaru-mail.kitto.company/
+- お問い合わせ: GitHub の Issues（https://github.com/Shosuke24/hotaru-mail/issues）、または hotaru-mail@kitto.company
+- 名前の似たほかのメールサービス・製品とは関係ありません
+
+## ページ
+
+- [トップ](https://hotaru-mail.kitto.company/): 機能の紹介
+- [サポート](https://hotaru-mail.kitto.company/support.html): 使い方とよくある質問（使えるメール・スマート受信トレイ・Gatekeeper・カレンダー・AI・チーム・キーボード）
+- [プライバシーポリシー](https://hotaru-mail.kitto.company/privacy.html): 保存する情報と通信する相手
+
+## できること
+
+- スマート受信トレイ: 人からのメール・通知・ニュースレターを自動で分け、人からのメールを「優先」「新着」として先に見せる。ピン留め・あとで読む・同じ送信者をまとめる
+- ホーム: 今日の予定、返事を待っている人、自分の担当、今日戻ってくるメール、開封されたメールを 1 枚に
+- Gatekeeper: 初めての送信者からのメールを受信トレイの手前で預かり、「受け取る」か「ブロック」を最初の一通で決める
+- おまかせ整理（ルール）: 差出人・件名・本文の言葉・分類・添付を条件に、既読・あとで読む・スヌーズ・担当などを自動で。「請求書や支払いの案内」のような、ふつうの言葉の条件も AI が判断する
+- スマートフォルダ: よく使う検索をサイドバーに。「今日」「〇〇さんから」「添付」「未読」などの言葉で検索できる
+- スヌーズ・送信予約・送信の取り消し・返事がない時のリマインダー。ウインドウを閉じても時間どおりに動く
+- 開封の確認: 相手のメールアプリが確認を返すと「開きました」と出る（メールの決まりの開封確認を使い、追跡用の画像は使わない）。開封を知らせる追跡用の画像は受信側で止める
+- カレンダー: メールで届いた招待（.ics）を自動で取り込み、予定を作って参加者に招待を送り、出欠の返事も反映。Google Meet・Zoom・Teams のリンクからそのまま参加
+- 会議メモ: AI が「決まったこと・やること」にまとめ、参加者にそのまま送れる
+- AI: 長いやりとりの要約、返信の候補、指示からの下書き、書き直し、翻訳、「今週中に返事が必要なメールは？」のような質問への回答（もとのメールを添えて答える）、返事が要りそうなメールへの返信の下書き（送るのは利用者が直してから）
+- チーム: メールを共有してコメントと @ での呼びかけ、担当と期限の割り当て、下書きの共同編集、期限つきの共有リンク（同じネットワークの人が開ける）
+- そのほか: 複数アカウントの統合、テンプレート・署名、添付ファイルの一覧、タスクのアプリ（Things・Todoist・OmniFocus）に送る、コマンドパレット、キーボードショートカット、5 つの光の色
+
+## 使えるメール
+
+- IMAP と SMTP に対応したメールアカウント
+- iCloud メール: Apple アカウントの「App 用パスワード」を使う
+- Gmail: 2 段階認証をオンにして「アプリ パスワード」を使う
+- Yahoo!メール: 設定で「IMAP/POP/SMTP アクセス」を有効にする
+- Outlook.com や多くの Microsoft 365 は、Microsoft の方針でパスワードでの接続が止められているため、いまは使えない。Google・Microsoft のログイン画面での接続（OAuth）には、まだ対応していない
+- アカウントを作らずに、架空のメールが入った「デモの受信トレイ」ですべての機能を試せる
+
+## AI について
+
+- AI は Anthropic の Claude。利用者が自分の API キー（console.anthropic.com で作成）を入れて使い、料金は利用者の Anthropic のアカウントにかかる
+- キーが無くても、この Mac の中だけで動く「簡易モード」で要約や返信の候補を使える
+- AI の機能を使った時だけ、そのメールの件名・本文・送信者名などを利用者の API キーで Anthropic に送る。開発者には何も届かない
+
+## プライバシー
+
+- 開発者のサーバー・アカウント登録・利用状況の解析・広告・トラッキングはない。開発者は利用者のメールやパスワードを見られない
+- メールは利用者のメールサーバーから直接受け取り、Mac の中（サンドボックス）に保存する。パスワードと API キーは macOS のキーチェーンの鍵で暗号化して保存する
+
+## よくある質問
+
+- 無料ですか？ — はい。有料プランはなく、すべての機能を最初から使えます。
+- iPhone や Windows で使えますか？ — いまは Mac（macOS 12 以降）のアプリです。
+- Gmail で使えますか？ — はい。Google アカウントで 2 段階認証をオンにして作った「アプリ パスワード」で接続します。
+- Outlook で使えますか？ — Outlook.com や多くの Microsoft 365 は、いまは使えません。
+- ほかのメールアプリでは有料の機能も使えますか？ — はい。スマート受信トレイ、Gatekeeper、スヌーズ、送信予約、開封の確認、AI の要約と下書き、チームのコメントなど、ほかのアプリでは有料になりがちな機能を無料で使えます。
+- 問い合わせ先は？ — GitHub の Issues（https://github.com/Shosuke24/hotaru-mail/issues）か hotaru-mail@kitto.company。
+
+## English summary
+
+Hotaru Mail is a free IMAP/SMTP email app for Mac (macOS 12 or later; Japanese interface) by kitto (https://kitto.company/). It shows mail from people first and bundles notifications and newsletters (smart inbox), holds mail from first-time senders at a "Gatekeeper", and includes snooze, scheduled send and undo send, reminders, read receipts, rules (including plain-language conditions judged by AI), smart folders, a Home screen, a calendar with invitations and AI meeting notes, AI summaries and drafts powered by Anthropic's Claude with your own API key (or an on-device simple mode), and team comments, assignments and shared drafts. There is no paid plan and no account sign-up. There is no developer-run server, no analytics, no ads and no tracking; mail is stored only on your Mac. Coming soon to the Mac App Store. Support: https://github.com/Shosuke24/hotaru-mail/issues
