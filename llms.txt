@@ -34,8 +34,8 @@
 ## 使えるメール
 
 - IMAP と SMTP に対応したメールアカウント
-- iCloud メール: Apple アカウントの「App 用パスワード」を使う
-- Gmail: 2 段階認証をオンにして「アプリ パスワード」を使う
+- iCloud メール: Apple アカウントの「App 用パスワード」を使う（手順: https://hotaru-mail.kitto.company/support.html#icloud ）
+- Gmail: 2 段階認証をオンにして「アプリ パスワード」を使う（手順: https://hotaru-mail.kitto.company/support.html#gmail ）
 - Yahoo!メール: 設定で「IMAP/POP/SMTP アクセス」を有効にする
 - Outlook.com や多くの Microsoft 365 は、Microsoft の方針でパスワードでの接続が止められているため、いまは使えない。Google・Microsoft のログイン画面での接続（OAuth）には、まだ対応していない
 - アカウントを作らずに、架空のメールが入った「デモの受信トレイ」ですべての機能を試せる
