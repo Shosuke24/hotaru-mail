@@ -27,7 +27,7 @@
       "about": {
         "@id": "https://hotaru-mail.kitto.company/#app"
       },
-      "dateModified": "2026-12-01",
+      "dateModified": "2026-12-10",
       "description": "Hotaru Mail の使い方とよくある質問、お問い合わせの方法。",
       "@type": "FAQPage",
       "mainEntity": [
@@ -46,7 +46,7 @@
           "inLanguage": "ja",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "IMAP と SMTP に対応したメールアカウントです。設定 → アカウント →「アカウントを追加」から追加します。 ・iCloud メール：Apple アカウントのページ（account.apple.com）の「サインインとセキュリティ」→「App 用パスワード」で作ったパスワードを入れます。 ・Gmail：Google アカウントで 2 段階認証をオンにしてから「アプリ パスワード」を作り、そのパスワードを入れます。 ・Yahoo!メール：Yahoo!メールの設定で「IMAP/POP/SMTP アクセス」を有効にします。 ・そのほか：お使いのメールサービスの案内にある、受信（IMAP）と送信（SMTP）のサーバー名を入れます。 Outlook.com や多くの Microsoft 365 は、Microsoft の方針でパスワードでの接続が止められているため、いまは使えません。Google・Microsoft のログイン画面での接続には、まだ対応していません。"
+            "text": "IMAP と SMTP に対応したメールアカウントです。設定 → アカウント →「アカウントを追加」から追加します。 ・iCloud メール：① Apple アカウントのページにサインインします。② 「サインインとセキュリティ」→「App 用パスワード」で、名前を「Hotaru」にして作ります。③ 出てきたパスワード（xxxx-xxxx-xxxx-xxxx）をコピーして、Hotaru の「App 用パスワード」の欄に貼ります。Apple アカウントの 2 ファクタ認証がオンになっている必要があります。 ・Gmail：① Google アカウントの 2 段階認証をオンにします（もうオンなら飛ばします）。② アプリ パスワードのページで、名前を「Hotaru」にして作ります。③ 出てきた 16 文字をコピーして、Hotaru の「アプリ パスワード」の欄に貼ります（空白が入ったままでもかまいません）。ふだんの Google のパスワードではつながりません。会社や学校の Google Workspace のアドレスも Gmail を選びます（管理者の設定によっては使えないことがあります）。 ・Yahoo!メール：Yahoo!メールの設定で「IMAP/POP/SMTP アクセス」を有効にします。 ・そのほか：お使いのメールサービスの案内にある、受信（IMAP）と送信（SMTP）のサーバー名を入れます。 Outlook.com や多くの Microsoft 365 は、Microsoft の方針でパスワードでの接続が止められているため、いまは使えません。Google・Microsoft のログイン画面での接続には、まだ対応していません。"
           }
         },
         {
@@ -201,12 +201,12 @@
         <h3>使えるメールは？</h3>
         <p>IMAP と SMTP に対応したメールアカウントです。設定 → アカウント →「アカウントを追加」から追加します。</p>
         <ul>
-            <li><strong>iCloud メール</strong>：Apple アカウントのページ（account.apple.com）の「サインインとセキュリティ」→「App 用パスワード」で作ったパスワードを入れます。</li>
-            <li><strong>Gmail</strong>：Google アカウントで 2 段階認証をオンにしてから「アプリ パスワード」を作り、そのパスワードを入れます。</li>
+            <li id="icloud"><strong>iCloud メール</strong>：① <a href="https://account.apple.com">Apple アカウントのページ</a>にサインインします。② 「サインインとセキュリティ」→「App 用パスワード」で、名前を「Hotaru」にして作ります。③ 出てきたパスワード（xxxx-xxxx-xxxx-xxxx）をコピーして、Hotaru の「App 用パスワード」の欄に貼ります。Apple アカウントの 2 ファクタ認証がオンになっている必要があります。</li>
+            <li id="gmail"><strong>Gmail</strong>：① Google アカウントの <a href="https://myaccount.google.com/signinoptions/twosv">2 段階認証</a>をオンにします（もうオンなら飛ばします）。② <a href="https://myaccount.google.com/apppasswords">アプリ パスワードのページ</a>で、名前を「Hotaru」にして作ります。③ 出てきた 16 文字をコピーして、Hotaru の「アプリ パスワード」の欄に貼ります（空白が入ったままでもかまいません）。ふだんの Google のパスワードではつながりません。会社や学校の Google Workspace のアドレスも Gmail を選びます（管理者の設定によっては使えないことがあります）。</li>
             <li><strong>Yahoo!メール</strong>：Yahoo!メールの設定で「IMAP/POP/SMTP アクセス」を有効にします。</li>
             <li><strong>そのほか</strong>：お使いのメールサービスの案内にある、受信（IMAP）と送信（SMTP）のサーバー名を入れます。</li>
         </ul>
-        <p>Outlook.com や多くの Microsoft 365 は、Microsoft の方針でパスワードでの接続が止められているため、いまは使えません。Google・Microsoft のログイン画面での接続には、まだ対応していません。</p>
+        <p id="outlook">Outlook.com や多くの Microsoft 365 は、Microsoft の方針でパスワードでの接続が止められているため、いまは使えません。Google・Microsoft のログイン画面での接続には、まだ対応していません。</p>
 
         <h2>受信トレイ</h2>
         <h3>スマート受信トレイとは？</h3>
