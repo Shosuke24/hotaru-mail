@@ -5,7 +5,7 @@
 - 提供: kitto（きっと）のワーク事業 — https://kitto.company/
 - 対応: Mac（macOS 12 以降）。画面は日本語
 - 料金: 無料。有料プランはなく、アカウント登録も要らない
-- 入手: Mac App Store で近日公開
+- 入手: Mac App Store（日本）で公開中 — https://apps.apple.com/jp/app/id6840846664?mt=12
 - 公式サイト: https://hotaru-mail.kitto.company/
 - お問い合わせ: GitHub の Issues（https://github.com/Shosuke24/hotaru-mail/issues）、または hotaru-mail@kitto.company
 - 名前の似たほかのメールサービス・製品とは関係ありません
